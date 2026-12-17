@@ -1,22 +1,14 @@
-# angelofthebloodydreams
+![angelofthebloodydreams · BLINDFOLD](assets/profile-banner.png)
 
-![angelofthebloodydreams · Audio software and digital design](assets/profile-banner.png)
+I build **[BLINDFOLD](https://github.com/angelofthebloodydreams/BLINDFOLD)**, a Windows music player inspired by Vista glass, chrome, and the web we grew up with.
 
-I build open-source software around local music and sound. I’m interested in Rust, the way audio tools work, and the glass, chrome and distinctive interfaces of the early 2000s.
+<p>
+  <a href="https://github.com/angelofthebloodydreams/BLINDFOLD">
+    <img src="assets/blindfold-icon.png" width="56" height="56" align="left" alt="BLINDFOLD icon">
+  </a>
+  <strong><a href="https://github.com/angelofthebloodydreams/BLINDFOLD">BLINDFOLD</a></strong> · <em>The Future We Lost</em><br>
+  A local Windows music player with Aero glass, Chrome aesthetics, Atmosphere Universe transitions, and audio-reactive ASCII scenes.<br>
+  <a href="https://github.com/angelofthebloodydreams/BLINDFOLD">View project</a> · <a href="https://github.com/angelofthebloodydreams/BLINDFOLD/releases/latest">Windows x64 download</a>
+</p>
 
-## Current project
-
-<p><a href="https://github.com/angelofthebloodydreams/BLINDFOLD"><img src="assets/blindfold-icon.png" width="64" height="64" alt="Blindfold glass eye icon"></a></p>
-
-**[Blindfold](https://github.com/angelofthebloodydreams/BLINDFOLD)** · *The Future We Lost*
-
-A local music player for Windows with an Aero-inspired interface and ASCII scenes that react to sound.
-
-## Tools and interests
-
-**Stack** · Rust, Tauri, TypeScript, React, SQLite, WASAPI  
-**Focus** · Audio software, local music players, nostalgic interfaces, experimental UI, open source
-
-## По-русски
-
-Разрабатываю Blindfold, локальный музыкальный плеер для Windows. Мне интересны Rust, устройство аудиоплееров и экспериментальные интерфейсы в духе нулевых. Работаю над проектом с открытым исходным кодом.
+<br clear="left">
